@@ -1,17 +1,13 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "marketplace-skill",
-  "description": "13 סקילים לקלוד שמוכרים בשבילכם בפייסבוק מרקטפלייס, בעברית ובשקלים: מודעה מתוך תמונות, בדיקת מחיר, תמונות מוצר, משא ומתן עם קונים, איסופים, תזמון לפי הלוח הישראלי, יד2 ועוד.",
+  "name": "ai-master",
   "owner": {
     "name": "Amichai Sheqel"
   },
   "plugins": [
     {
       "name": "marketplace-he",
-      "description": "13 סקילים לקלוד שמוכרים בשבילכם בפייסבוק מרקטפלייס, בעברית ובשקלים: מודעה מתוך תמונות, בדיקת מחיר, תמונות מוצר, משא ומתן עם קונים, איסופים, תזמון לפי הלוח הישראלי, יד2 ועוד.",
       "source": "./",
-      "category": "productivity",
-      "homepage": "https://github.com/amichaiai/marketplace-skill"
+      "description": "העוזר למכירה במרקטפלייס: 13 סקילים בעברית שכותבים מודעה מתמונות, בודקים מחיר, מתמקחים עם קונים וקובעים איסוף. בשקלים ולפי הלוח הישראלי."
     }
   ]
 }
