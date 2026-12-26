@@ -1,0 +1,19 @@
+{
+  "name": "marketplace-he",
+  "description": "13 סקילים לקלוד שמוכרים בשבילכם בפייסבוק מרקטפלייס, בעברית ובשקלים: מודעה מתוך תמונות, בדיקת מחיר, תמונות מוצר, משא ומתן עם קונים, איסופים, תזמון לפי הלוח הישראלי, יד2 ועוד.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Amichai Sheqel"
+  },
+  "homepage": "https://github.com/amichaiai/marketplace-skill",
+  "repository": "https://github.com/amichaiai/marketplace-skill",
+  "license": "MIT",
+  "keywords": [
+    "facebook-marketplace",
+    "hebrew",
+    "israel",
+    "claude-skills",
+    "negotiation",
+    "yad2"
+  ]
+}
